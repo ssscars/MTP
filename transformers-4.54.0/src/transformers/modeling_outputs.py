@@ -702,6 +702,9 @@ class CausalLMOutputWithPast(ModelOutput):
 class CausalLMOutputWithPastMTP(ModelOutput):
     loss: Optional[torch.FloatTensor] = None
     logits: Optional[torch.FloatTensor] = None
+    mtp_logits_0: Optional[torch.FloatTensor] = None
+    mtp_logits_1: Optional[torch.FloatTensor] = None
+    mtp_logits_2: Optional[torch.FloatTensor] = None
     past_key_values: Optional[Cache] = None
     hidden_states: Optional[tuple[torch.FloatTensor, ...]] = None
     attentions: Optional[tuple[torch.FloatTensor, ...]] = None

@@ -154,7 +154,7 @@ class MiMoModel(Qwen2Model):
         for step in range(self.config.num_speculative_steps):
             # Calc logits for the current Multi-Token Prediction (MTP) layers.
             input_ids, _ = roll_tensor(input_ids, shifts=-1, dims=-1)
-
+            
             # embedding
             input_embeds = self.embed_tokens(input_ids)
 
